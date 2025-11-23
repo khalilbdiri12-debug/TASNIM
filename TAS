@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Links</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            text-align: center;
+            padding: 50px;
+        }
+        h1 {
+            color: #333;
+        }
+        .link-button {
+            display: block;
+            width: 80%;
+            max-width: 400px;
+            margin: 15px auto;
+            padding: 15px;
+            font-size: 18px;
+            color: white;
+            background-color: #007bff;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: background-color 0.3s;
+        }
+        .link-button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <h1>My Links</h1>
+
+    <a class="link-button" href="https://suno.com/song/e62a59fa-1a82-4a06-9e52-bab8330548fa" target="_blank">Suno Track 1</a>
+    <a class="link-button" href="https://suno.com/song/d7d497aa-9770-402d-9d39-98d94b056b37" target="_blank">Suno Track 2</a>
+    <a class="link-button" href="https://suno.com/song/87cfb4ee-7a18-48e2-a751-7461c38f88dd" target="_blank">Suno Track 3</a>
+    <a class="link-button" href="https://fr.educaplay.com/utilisateur/13530548-tasnime/" target="_blank">Educaplay</a>
+    <a class="link-button" href="https://drive.google.com/file/d/1GLm6uLfuJft7ijLWTM9bSH4DLiBOeDVR/view?usp=drive_link" target="_blank">PDF File</a>
+    <a class="link-button" href="HTML_LINK_HERE" target="_blank">HTML Page</a>
+    <a class="link-button" href="ANOTHER_LINK_HERE" target="_blank">Other Link</a>
+
+</body>
+</html>
